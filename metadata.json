@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Domi"
+            }
+        ],
+        "Category": "Graphics",
+        "Description": "Sanfter Schneefall im Hintergrund mit optionaler Schnee-Anhäufung am unteren Rand und am Dock",
+        "Icon": "weather-snow",
+        "Id": "com.domi.snowfall",
+        "License": "GPLv3+",
+        "Name": "Winter Snowfall",
+        "Version": "1.0"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
