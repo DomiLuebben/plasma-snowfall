@@ -17,7 +17,7 @@ WallpaperItem {
     readonly property real flakeOpacity: Math.max(0.05, Math.min(1.0, root.configuration.FlakeOpacity ?? 0.82))
     readonly property color snowColor: root.configuration.SnowColor ?? "#ffffff"
 
-    readonly property bool enableAccumulation: root.configuration.EnableAccumulation ?? true
+    readonly property bool enableAccumulation: root.configuration.EnableAccumulation ?? false
     readonly property int maxPileHeight: Math.max(4, root.configuration.MaxPileHeight ?? 36)
     readonly property real accumulationSpeed: Math.max(0.1, root.configuration.AccumulationSpeed ?? 1.0)
 

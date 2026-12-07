@@ -27,7 +27,7 @@
       <default>#ffffff</default>
     </entry>
     <entry name="EnableAccumulation" type="Bool">
-      <default>true</default>
+      <default>false</default>
     </entry>
     <entry name="MaxPileHeight" type="Int">
       <default>36</default>
